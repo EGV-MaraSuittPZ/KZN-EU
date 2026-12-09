@@ -391,6 +391,8 @@ function renderTimeline() {
     { year: "FEB 2026", title: "Nacimiento — Dragons", desc: "El proyecto arranca bajo el nombre Dragons. Primeros jugadores, primeras bases, primer sueño.", highlight: true, badge: "ORIGEN" },
     { year: "JUN 2026", title: "Evolución a KAIZEN", desc: "Nueva gente, nueva identidad. El equipo renace como KAIZEN con más ambición y estructura.", highlight: true, badge: "NUEVO" },
     { year: "OCT 2026", title: "Creación del KZN Faactory", desc: "Creación del KZN Faactory.", highlight: true, badge: "NUEVO" },
+    { year: "DIC 2026", title: "Campeones de la Tournament of Power EU", desc: "KZN Factory se proclama campeón de la final de la Tournament of Power EU.", highlight: true, badge: "TÍTULO" },
+    { year: "DIC 2026", title: "Campeones de la Invictus EU", desc: "KAIZEN gana la final de la Invictus EU League y suma otro título europeo.", highlight: true, badge: "TÍTULO" },
   ];
   list.innerHTML = items.map(item => `
     <div class="tl-item ${item.highlight ? 'tl-highlight ' : ''}reveal">
