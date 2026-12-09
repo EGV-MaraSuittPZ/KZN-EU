@@ -20,7 +20,7 @@ const matchesData = [
   },
     {
     opponent: "Phantom Legacy JR", opponentLogo: "Logos/Phantomlegacy.webp",
-    ourScore: 2, opponentScore: 0, status: "upcoming", team: "win",
+    ourScore: 2, opponentScore: 0, status: "win", team: "factory",
     league: "Tournament of Power", leagueName: "Tournament of Power",
     round: "final",
     leagueLogo: "", date: "04/12/2026"
