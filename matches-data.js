@@ -16,14 +16,14 @@ const matchesData = [
     ourScore: 2, opponentScore: 0, status: "win",
     league: "InvictusEU", leagueName: "InvictusEU",
     round: "final",
-    leagueLogo: "", date: "06/11/2026"
+    leagueLogo: "", date: "06/12/2026"
   },
     {
     opponent: "Phantom Legacy JR", opponentLogo: "Logos/Phantomlegacy.webp",
     ourScore: 2, opponentScore: 0, status: "upcoming", team: "win",
     league: "Tournament of Power", leagueName: "Tournament of Power",
     round: "final",
-    leagueLogo: "", date: "04/11/2026"
+    leagueLogo: "", date: "04/12/2026"
   },
   {
     opponent: "Lunatics", opponentLogo: "Logos/lunatics.png",
