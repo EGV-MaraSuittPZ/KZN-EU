@@ -26,7 +26,7 @@ const matchesData = [
     leagueLogo: "", date: "04/12/2026"
   },
   {
-    opponent: "R.O.V.E", opponentLogo: "Logos/.png",
+    opponent: "R.O.V.E", opponentLogo: "Logos/rove.png",
     ourScore: 7, opponentScore: 0, status: "win",
     league: "PremierEU", leagueName: "PremierEU",
     round: "",
@@ -118,7 +118,7 @@ const matchesData = [
   },
   
   {
-    opponent: "R.O.V.E", opponentLogo: "",
+    opponent: "R.O.V.E", opponentLogo: "Logos/rove.png",
     ourScore: 7, opponentScore: 2, status: "win",
     league: "Scrim", leagueName: "Scrim",
     leagueLogo: "", date: "22/09/2026"
