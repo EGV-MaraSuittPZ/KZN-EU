@@ -26,6 +26,13 @@ const matchesData = [
     leagueLogo: "", date: "04/12/2026"
   },
   {
+    opponent: "R.O.V.E", opponentLogo: "Logos/.png",
+    ourScore: 7, opponentScore: 0, status: "win",
+    league: "PremierEU", leagueName: "PremierEU",
+    round: "",
+    leagueLogo: "", date: "29/11/2026"
+  },
+  {
     opponent: "Lunatics", opponentLogo: "Logos/lunatics.png",
     ourScore: 2, opponentScore: 0, status: "win",
     league: "InvictusEU", leagueName: "InvictusEU",
