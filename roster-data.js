@@ -11,7 +11,7 @@
 
 const rosterData = [
   // ── JUGADORES ──────────────────────────────────────────
-  { name: "-",    role: "jugador", position: "", photo: "", instagram: "" },
+  { name: "BossBasba",    role: "jugador", position: "TOP", photo: "", instagram: "" },
   { name: "Qzteraa",     role: "jugador", position: "Cap", photo: "", instagram: "" },
   { name: "iCanxriio",   role: "jugador", position: "",     photo: "", instagram: "" },
   { name: "-",   role: "jugador", position: "",     photo: "", instagram: "" },
