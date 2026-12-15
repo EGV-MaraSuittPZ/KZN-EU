@@ -16,7 +16,7 @@ const matchesData = [
     ourScore: 7, opponentScore: 0, status: "win",
     league: "PremierEU", leagueName: "PremierEU",
     round: "octavos",
-    leagueLogo: "", date: "10/11/2026"
+    leagueLogo: "", date: "13/12/2026"
   },
   {
     opponent: "HVK", opponentLogo: "Logos/hvk.png",
