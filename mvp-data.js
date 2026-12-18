@@ -10,5 +10,5 @@
 
 const mvpData = [
   // Ejemplo (descomenta cuando tengas MVPs):
-  // { player: "Xx_Druiazul", month: "Mayo", year: 2026, image: "MVP/05-2026.png", current: true }
+   { player: "Qaztera", month: "octubre", year: 2026, image: "MVP/.png", current: true }
 ];
